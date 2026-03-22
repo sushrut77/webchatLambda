@@ -1,0 +1,5 @@
+build/
+.gradle/
+gradle-8.12.1/
+gradle.zip
+gradle.properties
